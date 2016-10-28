@@ -1,7 +1,3 @@
-notextile. <section id="twitch" class="options_group">
-
-h2. Twitch player config
-
 This plugin reads Twitch videos only for now, not channels.
 
 h3. Recognised values for the @play@ attribute
@@ -45,6 +41,5 @@ Starts playback at the given timestamp.
 *Initial:* @true@
 *Format:* @1h2m3s@ =:
 
-p(alert-block information). %(ui-icon ui-icon-info).% More informations on "this GitHub webpage":https://github.com/justintv/Twitch-API/blob/master/embed-video.md
+More informations on "this GitHub webpage":https://github.com/justintv/Twitch-API/blob/master/embed-video.md
 
-notextile. </section>
