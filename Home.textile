@@ -33,7 +33,7 @@ h2. Installation
 # "Download":https://github.com/NicolasGraph/oui_player/releases the compiled plugin file or the source to compile a customized file.
 # Paste the content of the compiled plugin file under the *Admin > Plugins* tab and click the _Upload_ button.
 # Confirm the plugin install by clicking the _Install_ button on the plugin preview page.
-# Enable the plugin and click _Options_ or visit your "Admin > Preferences":?event=prefs#prefs_group_oui_player tab to fill the plugin prefs.
+# Enable the plugin and click _Options_ or visit your *Admin > Preferences* tab to fill the plugin prefs.
 
 h2. Update
 
