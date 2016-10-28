@@ -1,7 +1,3 @@
-notextile. <section id="archive" class="options_group">
-
-h2. Archive player config
-
 h3. Recognised values for the @play@ attribute
 
 * *id*
@@ -44,6 +40,4 @@ Specifies the URL of an image to display as the starting shot.
 *Initial:* none
 *valid:* image URL =:
 
-p(alert-block information). %(ui-icon ui-icon-info).% More informations on "this Archive webpage":https://archive.org/help/video.php.
-
-notextile. </section>
+More informations on "this Archive webpage":https://archive.org/help/video.php.
