@@ -1,7 +1,3 @@
-notextile. <section id="mixcloud" class="options_group">
-
-h2. Mixcloud player config
-
 h3. Recognised values for the @play@ attribute
 
 * http(s)://(www.)mixcloud.com/…
@@ -51,5 +47,3 @@ Uses the _mini_ player config.
 *Default:* related plugin pref
 *Initial:* @0@
 *Valid:* @0@ or @1@ =:
-
-notextile. </section>
