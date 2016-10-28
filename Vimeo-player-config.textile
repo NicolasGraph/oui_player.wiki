@@ -1,7 +1,3 @@
-notextile. <section id="vimeo" class="options_group">
-
-h2. Vimeo player config
-
 h3. Recognised values for the @play@ attribute
 
 * *id*
@@ -70,5 +66,3 @@ Show the title on the video.
 *valid:* @0@ or @1@ =:
 
 p(alert-block information). %(ui-icon ui-icon-info).% More informations on "this Vimeo webpage":https://developer.vimeo.com/player/embedding.
-
-notextile. </section>
