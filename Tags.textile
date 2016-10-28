@@ -1,7 +1,3 @@
-notextile. <section id="tags" class="options_group">
-
-h2. Tags
-
 h3. oui_player
 
 Embeds a video in the page using an iframe.
@@ -60,5 +56,3 @@ An URL or a custom field containing an URL to check against valid video URL sche
 - @provider@ :=
 Check the URL against valid URL schemes of the provided provider.
 *Default:* none =:
-
-notextile. </section>
