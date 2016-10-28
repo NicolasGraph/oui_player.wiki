@@ -1,0 +1,17 @@
+*(switcher-list) "Presentation/management":#basics
+* "Preferences/options":#prefs
+* "Tags basics":#tags
+* "ABC News player config":#abc
+* "Archive player config":#archive
+* "Dailymotion player config":#dailymotion
+* "Mixcloud player config":#mixcloud
+* "Myspace videos player config":#myspace
+* "Soundcloud player config":#soundcloud
+* "Twitch player config":#twitch
+* "Viddsee player config":#viddsee
+* "Vimeo player config":#vimeo
+* "Vine player config":#vine
+* "Youtube player config":#youtube
+* "Examples":#examples
+* "For developpers":#for-developers
+* "Credits/changelog":#credits
