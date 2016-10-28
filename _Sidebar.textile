@@ -1,17 +1,17 @@
-*(switcher-list) "Presentation/management":#basics
-* "Preferences/options":#prefs
-* "Tags basics":#tags
-* "ABC News player config":#abc
-* "Archive player config":#archive
-* "Dailymotion player config":#dailymotion
-* "Mixcloud player config":#mixcloud
-* "Myspace videos player config":#myspace
-* "Soundcloud player config":#soundcloud
-* "Twitch player config":#twitch
-* "Viddsee player config":#viddsee
-* "Vimeo player config":#vimeo
-* "Vine player config":#vine
-* "Youtube player config":#youtube
-* "Examples":#examples
-* "For developpers":#for-developers
-* "Credits/changelog":#credits
+*(switcher-list) "Presentation/management":/home
+* "Preferences/options":/Preferences-options
+* "Tags basics":/Tags
+* "ABC News player config":/Abc-News-player-config
+* "Archive player config":/Archive-player-config
+* "Dailymotion player config":/Dailymotion-player-config
+* "Mixcloud player config":/Micloud-player-config
+* "Myspace videos player config":/Myspace-player-config
+* "Soundcloud player config":/Soundcloud-player-config
+* "Twitch player config":/Twitch-player-config
+* "Viddsee player config":/Viddsee-player-config
+* "Vimeo player config":/Vimeo-player-config
+* "Vine player config":/Vine-player-config
+* "Youtube player config":/Youtube-player-config
+* "Examples":/Examples
+* "For developpers":/For-developers
+* "Credits/changelog":/Credits
