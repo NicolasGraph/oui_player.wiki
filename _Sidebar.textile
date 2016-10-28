@@ -1,17 +1,17 @@
-*(switcher-list) "Presentation/management":/home
-* "Preferences/options":/Preferences-options
-* "Tags basics":/Tags
-* "ABC News player config":/Abc-News-player-config
-* "Archive player config":/Archive-player-config
-* "Dailymotion player config":/Dailymotion-player-config
-* "Mixcloud player config":/Micloud-player-config
-* "Myspace videos player config":/Myspace-player-config
-* "Soundcloud player config":/Soundcloud-player-config
-* "Twitch player config":/Twitch-player-config
-* "Viddsee player config":/Viddsee-player-config
-* "Vimeo player config":/Vimeo-player-config
-* "Vine player config":/Vine-player-config
-* "Youtube player config":/Youtube-player-config
-* "Examples":/Examples
-* "For developpers":/For-developers
-* "Credits/changelog":/Credits
+*(switcher-list) "Presentation/management":/NicolasGraph/oui_player/wiki/home
+* "Preferences/options":/NicolasGraph/oui_player/wiki/Preferences-options
+* "Tags basics":/NicolasGraph/oui_player/wiki/Tags
+* "ABC News player config":/NicolasGraph/oui_player/wiki/Abc-News-player-config
+* "Archive player config":/NicolasGraph/oui_player/wiki/Archive-player-config
+* "Dailymotion player config":/NicolasGraph/oui_player/wiki/Dailymotion-player-config
+* "Mixcloud player config":/NicolasGraph/oui_player/wiki/Micloud-player-config
+* "Myspace videos player config":/NicolasGraph/oui_player/wiki/Myspace-player-config
+* "Soundcloud player config":/NicolasGraph/oui_player/wiki/Soundcloud-player-config
+* "Twitch player config":/NicolasGraph/oui_player/wiki/Twitch-player-config
+* "Viddsee player config":/NicolasGraph/oui_player/wiki/Viddsee-player-config
+* "Vimeo player config":/NicolasGraph/oui_player/wiki/Vimeo-player-config
+* "Vine player config":/NicolasGraph/oui_player/wiki/Vine-player-config
+* "Youtube player config":/NicolasGraph/oui_player/wiki/Youtube-player-config
+* "Examples":/NicolasGraph/oui_player/wiki/Examples
+* "For developpers":/NicolasGraph/oui_player/wiki/For-developers
+* "Credits/changelog":/NicolasGraph/oui_player/wiki/Credits
