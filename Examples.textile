@@ -1,7 +1,3 @@
-notextile. <section id="examples" class="options_group">
-
-h2. Examples
-
 h3. Display a player from the default values collected via plugin prefs
 
 bc(language-markup). <txp:oui_player />
@@ -37,5 +33,3 @@ bc(language-markup).. <txp:oui_if_player play="https://vimeo.com/155020267">
 </txp:oui_if_player>
 
 p. You can also add the provider attribute to check the URL against URL schemes of a defined provider.
-
-notextile. </section>
