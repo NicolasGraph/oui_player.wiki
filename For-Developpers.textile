@@ -1,7 +1,3 @@
-notextile. <section id="for-developers" class="options_group">
-
-h2. For Developpers
-
 h3. Using plugin classes and methods
 
 This plugin allow developers to easily embed configurable players directly via PHP.
@@ -109,5 +105,3 @@ The @Valid@ _magic system_ is designed to set the right preference widget accord
 * @valid => array('true', 'false')@ displays radio buttons using values @true@ and @false@.
 * @valid => array('a value', 'another value')@ displays a select list of the defined values.
 * @valid => array('', 'a value', 'another value')@ displays a select list of the defined values leaving a blank option at the begining.
-
-notextile. </section>
