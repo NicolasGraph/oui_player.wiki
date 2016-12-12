@@ -13,5 +13,5 @@
 * "Vine player config":/NicolasGraph/oui_player/wiki/Vine-player-config
 * "Youtube player config":/NicolasGraph/oui_player/wiki/Youtube-player-config
 * "Examples":/NicolasGraph/oui_player/wiki/Examples
-* "For developpers":/NicolasGraph/oui_player/wiki/For-developers
+* "For developpers":/NicolasGraph/oui_player/wiki/For-Developers
 * "Credits/changelog":/NicolasGraph/oui_player/wiki/Credits
